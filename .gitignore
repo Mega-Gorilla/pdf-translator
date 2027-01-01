@@ -86,6 +86,7 @@ dmypy.json
 
 # Output files
 output/
+!src/pdf_translator/output/
 *.pdf
 !tests/fixtures/*.pdf
 
