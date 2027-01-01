@@ -17,6 +17,7 @@ def test_cid_font_ascii_and_cjk():
     doc = pdfium.PdfDocument.new()
     doc.new_page(595, 842)  # Create page (return value not used directly)
     temp_path = Path("tests/outputs/test_cid_font.pdf")
+    temp_path.parent.mkdir(parents=True, exist_ok=True)
     with open(temp_path, "wb") as f:
         doc.save(f)
     doc.close()
